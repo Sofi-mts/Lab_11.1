@@ -1,0 +1,2 @@
+The while loop repeats its body
+while the condition is true.
